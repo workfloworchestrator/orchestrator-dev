@@ -60,7 +60,7 @@ echo "▶ Using local $PACKAGE from ORCH_UI_LIB_DIR"
 
 echo "▶ Installing and building the library"
 # Build before installing in the app: pnpm copies the files that exist at install time.
-(cd "$LIB_DIR" && pnpm install --frozen-lockfile && pnpm run build)
+cd "$LIB_DIR" && pnpm install --frozen-lockfile && pnpm run build
 
 if [ "$current_spec" != "$LOCAL_SPEC" ]; then
     echo "▶ Pointing $PACKAGE to $LOCAL_SPEC in package.json (don't commit this)"
